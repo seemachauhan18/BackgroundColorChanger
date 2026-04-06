@@ -12,21 +12,27 @@ button{
     width:100px;
     height:100px;
     border: 1px solid black;
+    cursor: pointer;
 }
 #red{
   background-color: red;
+  border: none;
 }
 #orange{
     background-color: orange;
+    border: none;
 }
 #yellow{
     background-color: yellow;
+    border: none;
 }
 #pink{
     background-color: pink;
+    border: none;
 }
 #green{
     background-color: green;
+    border: none;
 } 
  
 
